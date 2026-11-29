@@ -1,6 +1,6 @@
 // Keeps Dumpling Squish working offline.
 // When you change the game, raise the version number below so phones pick up the new copy.
-const CACHE = 'dumpling-squish-v1';
+const CACHE = 'dumpling-squish-v2';
 const FILES = [
   './',
   'index.html',
